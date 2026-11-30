@@ -13,7 +13,7 @@ from fuzzy_core import (
 
 # ── Page config ───────────────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="HuniAI · Kelayakan Hunian",
+    page_title=" Fauzan Ganteng",
     page_icon="🏠",
     layout="wide",
     initial_sidebar_state="expanded",
