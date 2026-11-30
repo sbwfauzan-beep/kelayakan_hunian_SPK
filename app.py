@@ -8,7 +8,7 @@ import pandas as pd
 import streamlit as st
 
 from fuzzy_core import (
-    PRESETS, Variabel, buat_rules_otomatis, kategori_dinamis, tsukamoto,
+    PRESETS, Variabel, buat_rulesotomatis, kategori_dinami tsukamoto,
 )
 
 # ── Page config ───────────────────────────────────────────────────────────────
